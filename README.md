@@ -201,6 +201,4 @@ npm run dev
 
 ## Author
 
-**M. Yasaswine** (ID: R200055)  
-Department of Computer Science and Engineering  
-Rajiv Gandhi University of Knowledge Technologies (RGUKT), RK Valley
+**M. Yasaswine** 
