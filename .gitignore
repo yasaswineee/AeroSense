@@ -1,0 +1,35 @@
+# Environment variables (never commit real secrets)
+.env
+*.env
+.env.*
+!.env.example
+
+# Local runtime user data
+backend/data/
+
+# Python virtual environments & bytecode
+venv/
+venv_mac/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Frontend dependencies & build outputs
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Archives (may contain bundled .env or local state)
+*.zip
+*.tar.gz
+
+# Logs & OS/editor metadata
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
